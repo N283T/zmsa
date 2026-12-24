@@ -1,5 +1,7 @@
 # zmsa
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595765.svg)](https://doi.org/10.5281/zenodo.25595765)
+
 A clean-room, pure-Zig 0.17.1 **FAMSA-2–style Multiple Sequence Alignment & Trimming Engine** with **pure Lean 4 formal verification**, built on [`zbiokit-commons`](https://github.com/N283T/zbiokit-commons) (`io/seq.zig`, `io/compress.zig`, `thread.zig`, `simd.zig`).
 
 ## Features
