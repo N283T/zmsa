@@ -1,0 +1,21 @@
+{
+  "title": "zmsa",
+  "description": "<p>Clean-room pure-Zig multiple sequence alignment (FAMSA-2-style bit-parallel LCS, Prim MST/UPGMA, SIMD affine-gap profile alignment) and trimAl-style trimming with Lean 4 formal proofs.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Nagae, Tsubasa",
+      "affiliation": "Artificial Intelligence Research Center (AIRC), National Institute of Advanced Industrial Science and Technology (AIST); Graduate School of Medical Life Science, Yokohama City University",
+      "orcid": "0009-0003-2202-8741"
+    }
+  ],
+  "keywords": [
+    "bioinformatics",
+    "multiple-sequence-alignment",
+    "formal-verification",
+    "lean4",
+    "zig"
+  ]
+}
